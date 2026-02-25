@@ -13,13 +13,21 @@
 layout: home
 ---
 
-I am a PhD student at the University of Melbourne, my Masters thesis can be found [here](/msc-thesis.pdf) and below is a collection of talks I've given. 
+My name is Benjamin Gerraty and I am a PhD student at the University of Melbourne. I am interesting in using singular learning theory (SLT) to study the structure of singularities in the population loss of neural networks, and using this structure to infer encoded computational structure in the network itself. My research involves using well established techniques from quantum field theory (QFT) and the renormalisation group (RG) to encode the bayesian learing in SLT as a statistical field theory (SFT) and probe the geometry via correlation functions and RG transformations of natural observables.  
+
+Prior to my PhD I completed my Masters degree at the Univeristy of Melbourne. My thesis investigated aspects of conformal field theory (CFT), a subset of quantum field theory for describing statistical mechanical models at fixed points where exact solutions can be found. I focused on finding exact solutions to correlation functions at these fixed points for rational conformal field theories (RCFTs) via conformal symmetry and operator product expansions. My thesis can be found [here](/msc-thesis.pdf).
+
+I currently work as a Graduate Researcher Academic Associate (GRAA) at the University of Melbourne. I have taught undergraduate classes on linear algebra, calculus I and II, as well as real analysis. My role involves runing tutorials, marking exams and assignments, and working as a course assistant designing assignment and exam questions.  
 
 # Talks
 
+- *29/08/25* [slides](/slides/ExceptionalExpectations.pdf) Expectations and the Exceptional Divisor at [ILIAD](https://www.iliadconference.com/)
+- *23/06/23* [slides](/slides/MechInterpTalk.pdf) Introduction to Mechanistic Interpretability at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
+- *27/07/23* [slides](/slides/Toy%20Models%20Appendix.pdf) Exact Phase Transitions in TMS at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
+
 ## Statistical Field Theory Seminar 
 
-I am giving a series of seminars on statistical field theory. 
+Below is a series of seminars I gave on statistical field theory during my PhD.
 
 - *30/11/23* [notes](/notes/SFT1-2.pdf) SFT1: Introduction and 1D Ising Model to Spin-1/2 Part 1
 - *14/12/23* [notes](/notes/SFT1-3.pdf) SFT1: Introduction and 1D Ising Model to Spin-1/2 Part 2
@@ -41,7 +49,6 @@ I am giving a series of seminars on statistical field theory.
 - D. Ridout (2014) *An Introduction to Conformal Field Theory: AMSI Summer School*
 - B. Gerraty (2021) *The Structure Constants of the Minimal Models*
 
-## Other
 
-- *23/06/23* Toy Models of Superposition (Mech Interp 1) at the SLT Summit 2023
-- *27/07/23* Toy Models Appendix at the SLT Summit 2023
+
+
