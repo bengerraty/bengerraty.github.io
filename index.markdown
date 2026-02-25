@@ -13,11 +13,11 @@
 layout: home
 ---
 
-My name is Benjamin Gerraty and I am a PhD student at the University of Melbourne. I am interesting in using singular learning theory (SLT) to study the structure of singularities in the population loss of neural networks, and using this structure to infer encoded computational structure in the network itself. My research involves using well established techniques from quantum field theory (QFT) and the renormalisation group (RG) to encode the bayesian learing in SLT as a statistical field theory (SFT) and probe the geometry via correlation functions and RG transformations of natural observables.  
+My name is Benjamin Gerraty, and I am a PhD student at the University of Melbourne. I am interested in using singular learning theory (SLT) to study the structure of singularities in the population loss of neural networks, and using this structure to infer encoded computational structure in the network itself. My research involves modifying well established techniques from quantum field theory (QFT) and the renormalisation group (RG) to encode the bayesian learning of the network as a statistical field theory (SFT), and probe the geometry via correlation functions and RG transformations of natural observables.  
 
-Prior to my PhD I completed my Masters degree at the Univeristy of Melbourne. My thesis investigated aspects of conformal field theory (CFT), a subset of quantum field theory for describing statistical mechanical models at fixed points where exact solutions can be found. I focused on finding exact solutions to correlation functions at these fixed points for rational conformal field theories (RCFTs) via conformal symmetry and operator product expansions. My thesis can be found [here](/msc-thesis.pdf).
+Prior to my PhD, I completed my Masters degree at the Univeristy of Melbourne. My thesis investigated aspects of conformal field theory (CFT), which are conformally invariant quantum field theories, for describing statistical mechanical models at fixed points where exact solutions may be found. I focused on computing the structure constants of correlation functions at these fixed points for rational conformal field theories (RCFTs). My thesis can be found [here](/msc-thesis.pdf).
 
-I currently work as a Graduate Researcher Academic Associate (GRAA) at the University of Melbourne. I have taught undergraduate classes on linear algebra, calculus I and II, as well as real analysis. My role involves runing tutorials, marking exams and assignments, and working as a course assistant designing assignment and exam questions.  
+I currently work as a Graduate Researcher Academic Associate (GRAA) at the University of Melbourne. I have taught undergraduate classes on linear algebra, calculus I and II, as well as real analysis. My role involves running tutorials, marking exams, assignments, and working as a course assistant designing assignment and exam questions.  
 
 # Talks
 
