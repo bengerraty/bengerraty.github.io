@@ -21,21 +21,21 @@ I currently work as a Graduate Researcher Academic Associate (GRAA) at the Unive
 
 # Talks
 
-- *29/08/25* [slides](/slides/ExceptionalExpectations.pdf) Expectations and the Exceptional Divisor at [ILIAD](https://www.iliadconference.com/)
-- *23/06/23* [slides](/slides/MechInterpTalk.pdf) Introduction to Mechanistic Interpretability at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
-- *27/07/23* [slides](/slides/Toy%20Models%20Appendix.pdf) Exact Phase Transitions in TMS at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
+- *29/08/25* Expectations and the Exceptional Divisor ([slides](/slides/ExceptionalExpectations.pdf)) at [ILIAD](https://www.iliadconference.com/)
+- *23/06/23* Introduction to Mechanistic Interpretability ([slides](/slides/MechInterpTalk.pdf)) at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
+- *27/07/23* Exact Phase Transitions in TMS ([slides](/slides/Toy%20Models%20Appendix.pdf)) at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
 
 ## Statistical Field Theory Seminar 
 
 Below is a series of seminars I gave on statistical field theory during my PhD.
 
-- *30/11/23* [notes](/notes/SFT1-2.pdf) SFT1: Introduction and 1D Ising Model to Spin-1/2 Part 1
-- *14/12/23* [notes](/notes/SFT1-3.pdf) SFT1: Introduction and 1D Ising Model to Spin-1/2 Part 2
-- *18/01/24* [notes](/notes/SFT2-3.pdf) SFT2: 2D Classical Ising Model to 1D Quantum Ising Model 
-- *08/02/24* [notes](/notes/SFT3-4.pdf) SFT3: Path Integrals and Fermions Part 1
-- *22/02/24* [notes](/notes/SFT3-4.pdf) SFT3: Path Integrals and Fermions Part 2
-- *07/03/24* [notes](/notes/SFT3-5.pdf) SFT3: Path Integrals and Fermions Part 3
-- *21/03/24* [notes](/notes/SFT4-2.pdf) SFT4: Conformal Transformations and the Virasoro Algebra
+- *30/11/23* SFT1: Introduction and 1D Ising Model to Spin-1/2 Part 1 ([notes](/notes/SFT1-2.pdf))
+- *14/12/23* SFT1: Introduction and 1D Ising Model to Spin-1/2 Part 2 ([notes](/notes/SFT1-3.pdf)) 
+- *18/01/24* SFT2: 2D Classical Ising Model to 1D Quantum Ising Model ([notes](/notes/SFT2-3.pdf))
+- *08/02/24* SFT3: Path Integrals and Fermions Part 1 ([notes](/notes/SFT3-4.pdf))
+- *22/02/24* SFT3: Path Integrals and Fermions Part 2 ([notes](/notes/SFT3-4.pdf) )
+- *07/03/24* SFT3: Path Integrals and Fermions Part 3 ([notes](/notes/SFT3-5.pdf) )
+- *21/03/24* SFT4: Conformal Transformations and the Virasoro Algebra ([notes](/notes/SFT4-2.pdf) )
  
 
 #### References
