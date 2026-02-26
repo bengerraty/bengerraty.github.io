@@ -24,6 +24,7 @@ I currently work as a Graduate Researcher Academic Associate (GRAA) at the Unive
 - *29/08/25* Expectations and the Exceptional Divisor ([slides](/slides/ExceptionalExpectations.pdf)) at [ILIAD](https://www.iliadconference.com/)
 - *23/06/23* Introduction to Mechanistic Interpretability ([slides](/slides/MechInterpTalk.pdf)) at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
 - *27/07/23* Exact Phase Transitions in TMS ([slides](/slides/Toy%20Models%20Appendix.pdf)) at [SLT & Alignment Summit](https://timaeus.co/events/2023-q2-berkeley-conference)
+- *22/10/21* The Structure Constants of the Minimal Models ([slides](/slides/MScPresentation.pdf)) 
 
 ## Statistical Field Theory Seminar 
 
