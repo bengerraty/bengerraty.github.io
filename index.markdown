@@ -7,13 +7,13 @@
 layout: home
 ---
 
-I am a postdoctoral researcher at the Korteweg-de Vries Institute for Mathematics, University of Amsterdam, working on singular learning theory (SLT). I completed my PhD at the University of Melbourne in 2026. You can reach me at benjaminkgerraty@gmail.com. 
+I am a postdoctoral researcher at the Korteweg-de Vries Institute for Mathematics, University of Amsterdam, working on singular learning theory (SLT). I completed my PhD at the University of Melbourne in 2026. 
 
 ## Research 
 
-"Singularities and Asymptotic Theory in Neural Networks." *PhD thesis, University of Melbourne, 2026.* [thesis](https://minerva-access.unimelb.edu.au/items/6bd7e085-3802-46e4-9d23-1d17b65b8a21)
+- "Singularities and Asymptotic Theory in Neural Networks." *PhD thesis, University of Melbourne, 2026.* [thesis](https://minerva-access.unimelb.edu.au/items/6bd7e085-3802-46e4-9d23-1d17b65b8a21)
 
-"The Structure Constants of the Minimal Models." *MSc thesis, University of Melbourne, 2021.* [thesis](https://researchers.ms.unimelb.edu.au/~dridout@unimelb/students/Gerraty.MScThesis.pdf)
+- "The Structure Constants of the Minimal Models." *MSc thesis, University of Melbourne, 2021.* [thesis](https://researchers.ms.unimelb.edu.au/~dridout@unimelb/students/Gerraty.MScThesis.pdf)
 
 ## Talks
 
